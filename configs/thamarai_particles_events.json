@@ -1,0 +1,207 @@
+{
+ "name": "naan_aalaana_thamarai_dj_remix",
+ "seed": 7,
+ "title_glow": {
+  "enabled": true,
+  "region": [
+   700,
+   0,
+   1920,
+   930
+  ],
+  "threshold": 215,
+  "blur": 11,
+  "base": 0.07,
+  "bass": 0.38
+ },
+ "halos": [
+  {
+   "center": [
+    852,
+    375
+   ],
+   "radius": 170,
+   "color_bgr": [
+    200,
+    225,
+    255
+   ],
+   "base": 0.06,
+   "bass": 0.3
+  },
+  {
+   "center": [
+    1711,
+    356
+   ],
+   "radius": 150,
+   "color_bgr": [
+    170,
+    70,
+    255
+   ],
+   "base": 0.04,
+   "bass": 0.22
+  },
+  {
+   "center": [
+    1791,
+    907
+   ],
+   "radius": 170,
+   "color_bgr": [
+    170,
+    70,
+    255
+   ],
+   "base": 0.04,
+   "bass": 0.22
+  },
+  {
+   "center": [
+    1068,
+    976
+   ],
+   "radius": 110,
+   "color_bgr": [
+    170,
+    70,
+    255
+   ],
+   "base": 0.04,
+   "bass": 0.22
+  }
+ ],
+ "flicker": [
+  {
+   "center": [
+    115,
+    402
+   ],
+   "radius": 120,
+   "color_bgr": [
+    60,
+    150,
+    255
+   ],
+   "base": 0.22,
+   "bass": 0.12
+  }
+ ],
+ "bars": {
+  "enabled": true,
+  "layout": "center_bass",
+  "count": 100,
+  "x0": 170,
+  "spacing": 16,
+  "baseline": 1033,
+  "max_up": 92,
+  "min_up": 6,
+  "down_ratio": 0.5
+ },
+ "petals": {
+  "enabled": true
+ },
+ "fireflies": {
+  "enabled": true,
+  "groups": [
+   {
+    "count": 16,
+    "x": [
+     20,
+     900
+    ],
+    "y": [
+     240,
+     1000
+    ]
+   },
+   {
+    "count": 10,
+    "x": [
+     920,
+     1850
+    ],
+    "y": [
+     720,
+     960
+    ]
+   }
+  ]
+ },
+ "glints": {
+  "enabled": true,
+  "region": [
+   900,
+   745,
+   1830,
+   880
+  ],
+  "count": 34
+ },
+ "events": {
+  "enabled": true,
+  "flash": 0.55,
+  "burst_count": 40
+ },
+ "zoom": {
+  "max": 0.03,
+  "anchor": [
+   960,
+   540
+  ],
+  "drift": 10,
+  "punch": 0.006,
+  "event_punch": 0.02
+ },
+ "fade": {
+  "in": 0.8,
+  "out": 1.5
+ },
+ "plate": {
+  "clean": [
+   {
+    "name": "static_neon_waveform",
+    "rect": [
+     140,
+     885,
+     1800,
+     1062
+    ],
+    "conditions": [
+     {
+      "mode": "neon_hot",
+      "r": 225,
+      "b": 130,
+      "g_max": 120,
+      "rg": 130
+     },
+     {
+      "mode": "neon_core",
+      "r": 238,
+      "g": 170,
+      "b": 190
+     }
+    ],
+    "exclude": [
+     [
+      985,
+      885,
+      1145,
+      1016
+     ],
+     [
+      1655,
+      885,
+      1800,
+      1026
+     ]
+    ],
+    "dilate": 9,
+    "radius": 6,
+    "feather": 2.5,
+    "feather_gain": 1.7
+   }
+  ]
+ }
+}

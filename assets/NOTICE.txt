@@ -1,0 +1,2 @@
+Poppins-SemiBold.ttf: Copyright The Poppins Project Authors. Licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
+It is used only for the on-screen timer. If the file is missing the scripts fall back to DejaVu Sans Bold.

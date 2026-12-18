@@ -1,0 +1,235 @@
+{
+ "name": "rasa_rasa_love_remix",
+ "seed": 11,
+ "title_glow": {
+  "enabled": true,
+  "region": [
+   1040,
+   20,
+   1920,
+   800
+  ],
+  "threshold": 205,
+  "blur": 11,
+  "base": 0.1,
+  "bass": 0.42
+ },
+ "bars": {
+  "enabled": true,
+  "layout": "left_ramp",
+  "count": 62,
+  "x0": 992,
+  "spacing": 15,
+  "baseline": 1033,
+  "max_up": 54,
+  "min_up": 5,
+  "down_ratio": 0.62,
+  "width": 7,
+  "color_bgr": [
+   190,
+   120,
+   255
+  ],
+  "core_bgr": [
+   225,
+   225,
+   255
+  ],
+  "glow_sigma": 7,
+  "glow_gain": 1.5,
+  "ramp_floor": 0.28,
+  "ramp_len": 22
+ },
+ "progress": {
+  "enabled": true,
+  "rect": [
+   1125,
+   806,
+   1842,
+   872
+  ],
+  "track": [
+   1259,
+   1730,
+   838
+  ],
+  "left_x": 1145,
+  "right_x": 1760,
+  "total_label": "auto",
+  "font_size": 27
+ },
+ "ring": {
+  "enabled": true,
+  "center": [
+   1497,
+   924
+  ],
+  "radius": 60
+ },
+ "hearts": {
+  "enabled": true
+ },
+ "sparkles": {
+  "enabled": true,
+  "points": [
+   [
+    873,
+    540
+   ],
+   [
+    1011,
+    597
+   ],
+   [
+    689,
+    138
+   ],
+   [
+    287,
+    46
+   ],
+   [
+    1149,
+    298
+   ],
+   [
+    1861,
+    344
+   ],
+   [
+    1206,
+    574
+   ],
+   [
+    1689,
+    718
+   ],
+   [
+    1488,
+    201
+   ],
+   [
+    379,
+    643
+   ],
+   [
+    1330,
+    410
+   ],
+   [
+    1560,
+    330
+   ],
+   [
+    1740,
+    560
+   ],
+   [
+    1090,
+    470
+   ],
+   [
+    940,
+    330
+   ],
+   [
+    1790,
+    160
+   ]
+  ]
+ },
+ "zoom": {
+  "max": 0.04,
+  "anchor": [
+   940,
+   535
+  ],
+  "drift": 8,
+  "punch": 0.006,
+  "event_punch": 0.02
+ },
+ "fade": {
+  "in": 0.8,
+  "out": 1.4
+ },
+ "plate": {
+  "clean": [
+   {
+    "name": "progress_row",
+    "rect": [
+     1138,
+     806,
+     1842,
+     872
+    ],
+    "conditions": [
+     {
+      "mode": "min_channel",
+      "thr": 120
+     },
+     {
+      "mode": "max_channel",
+      "thr": 100,
+      "x_min": 1290
+     }
+    ],
+    "circles": [
+     [
+      1259,
+      838,
+      36
+     ]
+    ],
+    "dilate": 9,
+    "radius": 6,
+    "feather": 4,
+    "feather_gain": 1.5,
+    "exclude": [
+     [
+      1420,
+      856,
+      1575,
+      874
+     ]
+    ]
+   },
+   {
+    "name": "bottom_waveform",
+    "rect": [
+     0,
+     955,
+     1920,
+     1080
+    ],
+    "conditions": [
+     {
+      "mode": "pinkbar",
+      "r": 140,
+      "b": 95,
+      "x_min": 975,
+      "dilate": 13
+     },
+     {
+      "mode": "glow",
+      "r": 60,
+      "rg": 20,
+      "x_min": 1180,
+      "dilate": 5
+     }
+    ],
+    "dilate": 0,
+    "radius": 9,
+    "feather": 6,
+    "feather_gain": 1.5,
+    "exclude": [
+     [
+      1420,
+      948,
+      1575,
+      996
+     ]
+    ]
+   }
+  ]
+ }
+}
